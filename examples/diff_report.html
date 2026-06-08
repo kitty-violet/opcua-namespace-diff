@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OPC UA Namespace Diff Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; }
+    th, td { border: 1px solid #d1d5db; padding: 0.45rem 0.6rem; text-align: left; }
+    th { background: #f3f4f6; }
+    code { background: #f3f4f6; padding: 0.1rem 0.25rem; border-radius: 3px; }
+    .muted { color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>OPC UA Namespace Diff Report</h1>
+  <p class="muted">Generated: 2026-06-06T09:24:15Z</p>
+  <p><strong>Before:</strong> examples\before.json</p>
+  <p><strong>After:</strong> examples\after.json</p>
+
+  <h2>Summary</h2>
+  <table>
+    <tr><th>Type</th><th>Count</th></tr>
+    <tr><td>Added</td><td>1</td></tr>
+    <tr><td>Removed</td><td>1</td></tr>
+    <tr><td>Changed</td><td>1</td></tr>
+    <tr><td>Reference changed</td><td>1</td></tr>
+  </table>
+
+  <h2>Added Nodes</h2>
+<table><tr><th>NodeId</th><th>BrowseName</th><th>NodeClass</th><th>Path</th></tr>
+<tr><td><code>ns=2;s=Line1.Speed</code></td><td>2:Speed</td><td>Variable</td><td>Objects / Line1 / Speed</td></tr>
+</table>
+  <h2>Removed Nodes</h2>
+<table><tr><th>NodeId</th><th>BrowseName</th><th>NodeClass</th><th>Path</th></tr>
+<tr><td><code>ns=2;s=Line1.LegacyCounter</code></td><td>2:LegacyCounter</td><td>Variable</td><td>Objects / Line1 / LegacyCounter</td></tr>
+</table>
+  <h2>Field Changes</h2>
+<table><tr><th>NodeId</th><th>Field</th><th>Before</th><th>After</th></tr>
+<tr><td><code>ns=2;s=Line1.Temperature</code></td><td>display_name</td><td>Temperature</td><td>Product Temperature</td></tr>
+<tr><td><code>ns=2;s=Line1.Temperature</code></td><td>data_type</td><td>Float</td><td>Double</td></tr>
+<tr><td><code>ns=2;s=Line1.Temperature</code></td><td>access_level</td><td>CurrentRead</td><td>CurrentRead | CurrentWrite</td></tr>
+<tr><td><code>ns=2;s=Line1.Temperature</code></td><td>historizing</td><td>False</td><td>True</td></tr>
+<tr><td><code>ns=2;s=Line1.Temperature</code></td><td>description</td><td>Main tank temperature</td><td>Main tank product temperature</td></tr>
+</table>
+  <h2>Reference Changes</h2>
+<table><tr><th>NodeId</th><th>Direction</th><th>Reference</th></tr>
+<tr><td><code>ns=2;s=Line1</code></td><td>added</td><td>HasComponent -&gt; ns=2;s=Line1.Speed (2:Speed)</td></tr>
+<tr><td><code>ns=2;s=Line1</code></td><td>removed</td><td>HasComponent -&gt; ns=2;s=Line1.Pressure (2:Pressure)</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,43 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local generated outputs
+diff.html
+diff.json
+snapshot.json
+
+# Never commit real credentials or customer snapshots.
+.env
+*.pem
+*.key
+*.pfx
+
+# Added by GitHub One-Click Uploader
+.env.*
+*.p12
+id_rsa
+id_dsa
+credentials.json
+token.json
+node_modules/
+bin/
+obj/
+artifacts/
+*.log
+*.bak
+*.bak_*
+latest.tsv
+daily-snapshots.tsv
+snapshots.csv
+cleanup-log.txt
+startup-log.txt

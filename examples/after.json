@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-06-06T10:00:00Z",
+  "endpoint": "opc.tcp://localhost:4840",
+  "root_node": "i=85",
+  "max_depth": 4,
+  "metadata": {
+    "capture_mode": "example"
+  },
+  "nodes": [
+    {
+      "node_id": "ns=2;s=Line1",
+      "browse_name": "2:Line1",
+      "display_name": "Line 1",
+      "node_class": "Object",
+      "description": "Production line 1",
+      "references": [
+        {
+          "reference_type": "HasComponent",
+          "target_node_id": "ns=2;s=Line1.Temperature",
+          "target_browse_name": "2:Temperature",
+          "is_forward": true
+        },
+        {
+          "reference_type": "HasComponent",
+          "target_node_id": "ns=2;s=Line1.Speed",
+          "target_browse_name": "2:Speed",
+          "is_forward": true
+        }
+      ],
+      "browse_path": ["Objects", "Line1"],
+      "namespace_uri": "urn:example:line"
+    },
+    {
+      "node_id": "ns=2;s=Line1.Temperature",
+      "browse_name": "2:Temperature",
+      "display_name": "Product Temperature",
+      "node_class": "Variable",
+      "data_type": "Double",
+      "value_rank": -1,
+      "access_level": "CurrentRead | CurrentWrite",
+      "user_access_level": "CurrentRead",
+      "historizing": true,
+      "description": "Main tank product temperature",
+      "references": [],
+      "browse_path": ["Objects", "Line1", "Temperature"],
+      "namespace_uri": "urn:example:line"
+    },
+    {
+      "node_id": "ns=2;s=Line1.Pressure",
+      "browse_name": "2:Pressure",
+      "display_name": "Pressure",
+      "node_class": "Variable",
+      "data_type": "Float",
+      "value_rank": -1,
+      "access_level": "CurrentRead",
+      "user_access_level": "CurrentRead",
+      "historizing": false,
+      "description": "Pump discharge pressure",
+      "references": [],
+      "browse_path": ["Objects", "Line1", "Pressure"],
+      "namespace_uri": "urn:example:line"
+    },
+    {
+      "node_id": "ns=2;s=Line1.Speed",
+      "browse_name": "2:Speed",
+      "display_name": "Speed",
+      "node_class": "Variable",
+      "data_type": "Float",
+      "value_rank": -1,
+      "access_level": "CurrentRead",
+      "user_access_level": "CurrentRead",
+      "historizing": false,
+      "description": "Conveyor speed",
+      "references": [],
+      "browse_path": ["Objects", "Line1", "Speed"],
+      "namespace_uri": "urn:example:line"
+    }
+  ]
+}
